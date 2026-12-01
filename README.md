@@ -95,7 +95,7 @@ Here are some of the tools I use to get my work done:
 <!--START_SECTION:waka-->
 **My GitHub Data**
 
-> 268 Contributions in the Year 2026
+> 271 Contributions in the Year 2026
 > 
 > 133.3 kB Used in GitHub's Storage
 > 
@@ -111,16 +111,16 @@ Here are some of the tools I use to get my work done:
 I work mostly in the mornings: 
 Morning      31 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.47% 
 Daytime      139 commits    ███████████░░░░░░░░░░░░░░   46.96% 
-Evening      90 commits     ███████░░░░░░░░░░░░░░░░░░   30.41% 
-Night        36 commits     ███░░░░░░░░░░░░░░░░░░░░░░   12.16%
+Evening      93 commits     ███████░░░░░░░░░░░░░░░░░░   31.42% 
+Night        33 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   11.15%
 
 
 I'm Most Productive on Sunday: 
-Monday       41 commits     ███░░░░░░░░░░░░░░░░░░░░░░   13.85% 
+Monday       44 commits     ███░░░░░░░░░░░░░░░░░░░░░░   14.86% 
 Tuesday      53 commits     ████░░░░░░░░░░░░░░░░░░░░░   17.91% 
 Wednesday    41 commits     ███░░░░░░░░░░░░░░░░░░░░░░   13.85% 
 Thursday     25 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   8.45% 
-Friday       34 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   11.49% 
+Friday       31 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.47% 
 Saturday     38 commits     ███░░░░░░░░░░░░░░░░░░░░░░   12.84% 
 Sunday       64 commits     █████░░░░░░░░░░░░░░░░░░░░   21.62%
 
@@ -133,27 +133,27 @@ Sunday       64 commits     █████░░░░░░░░░░░░�
 Time Zone: America/Toronto
 
 Programming Languages: 
-C++                      21 hrs 56 mins      █████░░░░░░░░░░░░░░░░░░░░   22.68% 
-Python                   14 hrs 28 mins      ███░░░░░░░░░░░░░░░░░░░░░░   14.97% 
-Latex                    13 hrs 41 mins      ███░░░░░░░░░░░░░░░░░░░░░░   14.15% 
-C/c++                    10 hrs 16 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   10.61% 
-Markdown                 8 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   9.06%
+C++                      23 hrs 1 mins       █████░░░░░░░░░░░░░░░░░░░░   22.91% 
+Python                   14 hrs 28 mins      ███░░░░░░░░░░░░░░░░░░░░░░   14.4% 
+Latex                    13 hrs 41 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.61% 
+C/c++                    11 hrs 3 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   11% 
+Markdown                 10 hrs 1 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   9.97%
 
 Editors: 
-CLion                    75 hrs 34 mins      ███████████████████░░░░░░   78.13% 
-IntelliJ                 21 hrs 9 mins       █████░░░░░░░░░░░░░░░░░░░░   21.87%
+CLion                    79 hrs 21 mins      ███████████████████░░░░░░   78.95% 
+IntelliJ                 21 hrs 9 mins       █████░░░░░░░░░░░░░░░░░░░░   21.05%
 
 Projects: 
-robot-repo-ros2          27 hrs 47 mins      ███████░░░░░░░░░░░░░░░░░░   28.73% 
-Comp345Project           25 hrs 20 mins      ██████░░░░░░░░░░░░░░░░░░░   26.19% 
-School-LaTeX             15 hrs 23 mins      ███░░░░░░░░░░░░░░░░░░░░░░   15.91% 
-scsr-eskf                11 hrs 33 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   11.94% 
-Comp352                  5 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   5.54%
+robot-repo-ros2          29 hrs 17 mins      ███████░░░░░░░░░░░░░░░░░░   29.13% 
+Comp345Project           27 hrs 37 mins      ██████░░░░░░░░░░░░░░░░░░░   27.48% 
+School-LaTeX             15 hrs 23 mins      ███░░░░░░░░░░░░░░░░░░░░░░   15.31% 
+scsr-eskf                11 hrs 33 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   11.49% 
+Comp352                  5 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   5.33%
 
 ```
 
 
- Last Updated on 30/11/2026 16:34:58 UTC
+ Last Updated on 01/12/2026 23:27:45 UTC
 <!--END_SECTION:waka-->
 
 <div style="white-space:nowrap;width:100%;position: relative;display: inline-block">
