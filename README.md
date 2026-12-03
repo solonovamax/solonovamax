@@ -109,20 +109,20 @@ Here are some of the tools I use to get my work done:
 
 ```text
 I work mostly in the mornings: 
-Morning      31 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.47% 
-Daytime      139 commits    ███████████░░░░░░░░░░░░░░   46.96% 
-Evening      93 commits     ███████░░░░░░░░░░░░░░░░░░   31.42% 
-Night        33 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   11.15%
+Morning      31 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.69% 
+Daytime      139 commits    ███████████░░░░░░░░░░░░░░   47.93% 
+Evening      92 commits     ███████░░░░░░░░░░░░░░░░░░   31.72% 
+Night        28 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   9.66%
 
 
 I'm Most Productive on Sunday: 
-Monday       44 commits     ███░░░░░░░░░░░░░░░░░░░░░░   14.86% 
-Tuesday      53 commits     ████░░░░░░░░░░░░░░░░░░░░░   17.91% 
-Wednesday    41 commits     ███░░░░░░░░░░░░░░░░░░░░░░   13.85% 
-Thursday     25 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   8.45% 
-Friday       31 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.47% 
-Saturday     38 commits     ███░░░░░░░░░░░░░░░░░░░░░░   12.84% 
-Sunday       64 commits     █████░░░░░░░░░░░░░░░░░░░░   21.62%
+Monday       44 commits     ███░░░░░░░░░░░░░░░░░░░░░░   15.17% 
+Tuesday      53 commits     ████░░░░░░░░░░░░░░░░░░░░░   18.28% 
+Wednesday    41 commits     ███░░░░░░░░░░░░░░░░░░░░░░   14.14% 
+Thursday     25 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   8.62% 
+Friday       31 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.69% 
+Saturday     32 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   11.03% 
+Sunday       64 commits     █████░░░░░░░░░░░░░░░░░░░░   22.07%
 
 ```
 
@@ -133,27 +133,27 @@ Sunday       64 commits     █████░░░░░░░░░░░░�
 Time Zone: America/Toronto
 
 Programming Languages: 
-C++                      23 hrs 1 mins       █████░░░░░░░░░░░░░░░░░░░░   22.91% 
-Python                   14 hrs 28 mins      ███░░░░░░░░░░░░░░░░░░░░░░   14.4% 
-Latex                    13 hrs 41 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.61% 
-C/c++                    11 hrs 3 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   11% 
-Markdown                 10 hrs 1 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   9.97%
+C++                      25 hrs 0 mins       ██████░░░░░░░░░░░░░░░░░░░   24.44% 
+Python                   14 hrs 28 mins      ███░░░░░░░░░░░░░░░░░░░░░░   14.15% 
+C/c++                    11 hrs 40 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   11.4% 
+Latex                    11 hrs 32 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   11.27% 
+Markdown                 10 hrs 23 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   10.15%
 
 Editors: 
-CLion                    79 hrs 21 mins      ███████████████████░░░░░░   78.95% 
-IntelliJ                 21 hrs 9 mins       █████░░░░░░░░░░░░░░░░░░░░   21.05%
+CLion                    83 hrs 22 mins      ████████████████████░░░░░   81.47% 
+IntelliJ                 18 hrs 58 mins      ████░░░░░░░░░░░░░░░░░░░░░   18.53%
 
 Projects: 
-robot-repo-ros2          29 hrs 17 mins      ███████░░░░░░░░░░░░░░░░░░   29.13% 
-Comp345Project           27 hrs 37 mins      ██████░░░░░░░░░░░░░░░░░░░   27.48% 
-School-LaTeX             15 hrs 23 mins      ███░░░░░░░░░░░░░░░░░░░░░░   15.31% 
-scsr-eskf                11 hrs 33 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   11.49% 
-Comp352                  5 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   5.33%
+robot-repo-ros2          32 hrs 43 mins      ███████░░░░░░░░░░░░░░░░░░   31.98% 
+Comp345Project           28 hrs 8 mins       ██████░░░░░░░░░░░░░░░░░░░   27.5% 
+School-LaTeX             13 hrs 12 mins      ███░░░░░░░░░░░░░░░░░░░░░░   12.9% 
+scsr-eskf                11 hrs 33 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   11.28% 
+Comp352                  5 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   5.23%
 
 ```
 
 
- Last Updated on 01/12/2026 23:27:45 UTC
+ Last Updated on 03/12/2026 04:36:05 UTC
 <!--END_SECTION:waka-->
 
 <div style="white-space:nowrap;width:100%;position: relative;display: inline-block">
