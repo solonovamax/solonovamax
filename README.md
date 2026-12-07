@@ -95,7 +95,7 @@ Here are some of the tools I use to get my work done:
 <!--START_SECTION:waka-->
 **My GitHub Data**
 
-> 290 Contributions in the Year 2026
+> 291 Contributions in the Year 2026
 > 
 > 133.3 kB Used in GitHub's Storage
 > 
@@ -121,8 +121,8 @@ Tuesday      53 commits     ████░░░░░░░░░░░░░�
 Wednesday    43 commits     ███░░░░░░░░░░░░░░░░░░░░░░   14.83% 
 Thursday     25 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   8.62% 
 Friday       21 commits     █░░░░░░░░░░░░░░░░░░░░░░░░   7.24% 
-Saturday     46 commits     ███░░░░░░░░░░░░░░░░░░░░░░   15.86% 
-Sunday       64 commits     █████░░░░░░░░░░░░░░░░░░░░   22.07%
+Saturday     45 commits     ███░░░░░░░░░░░░░░░░░░░░░░   15.52% 
+Sunday       65 commits     █████░░░░░░░░░░░░░░░░░░░░   22.41%
 
 ```
 
@@ -133,27 +133,27 @@ Sunday       64 commits     █████░░░░░░░░░░░░�
 Time Zone: America/Toronto
 
 Programming Languages: 
-C++                      32 hrs 54 mins      ███████░░░░░░░░░░░░░░░░░░   28.85% 
-C/c++                    15 hrs 51 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.9% 
-Python                   14 hrs 14 mins      ███░░░░░░░░░░░░░░░░░░░░░░   12.48% 
-Latex                    11 hrs 32 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   10.11% 
-C/c++ header             10 hrs 50 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   9.51%
+C++                      32 hrs 53 mins      ███████░░░░░░░░░░░░░░░░░░   29.12% 
+C/c++                    15 hrs 53 mins      ███░░░░░░░░░░░░░░░░░░░░░░   14.07% 
+Latex                    15 hrs 30 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.73% 
+Python                   14 hrs 14 mins      ███░░░░░░░░░░░░░░░░░░░░░░   12.6% 
+C/c++ header             10 hrs 51 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   9.61%
 
 Editors: 
-CLion                    93 hrs 51 mins      ████████████████████░░░░░   82.29% 
-IntelliJ                 20 hrs 12 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.71%
+CLion                    93 hrs 54 mins      ████████████████████░░░░░   83.13% 
+IntelliJ                 19 hrs 3 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.87%
 
 Projects: 
-robot-repo-ros2          35 hrs 40 mins      ███████░░░░░░░░░░░░░░░░░░   31.27% 
-Comp345Project           35 hrs 18 mins      ███████░░░░░░░░░░░░░░░░░░   30.95% 
-School-LaTeX             13 hrs 12 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   11.57% 
-scsr-eskf                11 hrs 33 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   10.12% 
-Comp352                  6 hrs 36 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   5.78%
+robot-repo-ros2          35 hrs 39 mins      ███████░░░░░░░░░░░░░░░░░░   31.57% 
+Comp345Project           35 hrs 18 mins      ███████░░░░░░░░░░░░░░░░░░   31.25% 
+School-LaTeX             17 hrs 24 mins      ███░░░░░░░░░░░░░░░░░░░░░░   15.41% 
+scsr-eskf                11 hrs 33 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   10.22% 
+Comp348A2                5 hrs 1 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   4.45%
 
 ```
 
 
- Last Updated on 06/12/2026 14:11:41 UTC
+ Last Updated on 07/12/2026 16:40:52 UTC
 <!--END_SECTION:waka-->
 
 <div style="white-space:nowrap;width:100%;position: relative;display: inline-block">
