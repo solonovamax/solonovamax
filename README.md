@@ -95,13 +95,13 @@ Here are some of the tools I use to get my work done:
 <!--START_SECTION:waka-->
 **My GitHub Data**
 
-> 291 Contributions in the Year 2026
+> 292 Contributions in the Year 2026
 > 
 > 133.3 kB Used in GitHub's Storage
 > 
 > Opted to Hire
 > 
-> 194 Public Repositories
+> 195 Public Repositories
 > 
 > 9 Private Repositories
 > 
@@ -109,20 +109,20 @@ Here are some of the tools I use to get my work done:
 
 ```text
 I work mostly in the mornings: 
-Morning      31 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.69% 
-Daytime      143 commits    ████████████░░░░░░░░░░░░░   49.31% 
-Evening      96 commits     ████████░░░░░░░░░░░░░░░░░   33.1% 
-Night        20 commits     █░░░░░░░░░░░░░░░░░░░░░░░░   6.9%
+Morning      25 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.59% 
+Daytime      101 commits    ██████████░░░░░░░░░░░░░░░   42.8% 
+Evening      87 commits     █████████░░░░░░░░░░░░░░░░   36.86% 
+Night        23 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   9.75%
 
 
 I'm Most Productive on Sunday: 
-Monday       38 commits     ███░░░░░░░░░░░░░░░░░░░░░░   13.1% 
-Tuesday      53 commits     ████░░░░░░░░░░░░░░░░░░░░░   18.28% 
-Wednesday    43 commits     ███░░░░░░░░░░░░░░░░░░░░░░   14.83% 
-Thursday     25 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   8.62% 
-Friday       21 commits     █░░░░░░░░░░░░░░░░░░░░░░░░   7.24% 
-Saturday     45 commits     ███░░░░░░░░░░░░░░░░░░░░░░   15.52% 
-Sunday       65 commits     █████░░░░░░░░░░░░░░░░░░░░   22.41%
+Monday       37 commits     ███░░░░░░░░░░░░░░░░░░░░░░   15.68% 
+Tuesday      50 commits     █████░░░░░░░░░░░░░░░░░░░░   21.19% 
+Wednesday    23 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   9.75% 
+Thursday     12 commits     █░░░░░░░░░░░░░░░░░░░░░░░░   5.08% 
+Friday       10 commits     █░░░░░░░░░░░░░░░░░░░░░░░░   4.24% 
+Saturday     43 commits     ████░░░░░░░░░░░░░░░░░░░░░   18.22% 
+Sunday       61 commits     ██████░░░░░░░░░░░░░░░░░░░   25.85%
 
 ```
 
@@ -133,27 +133,27 @@ Sunday       65 commits     █████░░░░░░░░░░░░�
 Time Zone: America/Toronto
 
 Programming Languages: 
-C++                      30 hrs 59 mins      ███████░░░░░░░░░░░░░░░░░░   29.4% 
-C/c++                    14 hrs 37 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.87% 
-Python                   13 hrs 41 mins      ███░░░░░░░░░░░░░░░░░░░░░░   12.98% 
-Latex                    11 hrs 13 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   10.64% 
-C/c++ header             10 hrs 1 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   9.49%
+C++                      30 hrs 59 mins      ███████░░░░░░░░░░░░░░░░░░   29.32% 
+C/c++                    14 hrs 37 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.83% 
+Python                   13 hrs 41 mins      ███░░░░░░░░░░░░░░░░░░░░░░   12.94% 
+Latex                    11 hrs 14 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   10.63% 
+C/c++ header             10 hrs 1 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   9.47%
 
 Editors: 
-CLion                    88 hrs 17 mins      ████████████████████░░░░░   83.72% 
-IntelliJ                 17 hrs 10 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.28%
+CLion                    88 hrs 17 mins      ████████████████████░░░░░   83.48% 
+IntelliJ                 17 hrs 28 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.52%
 
 Projects: 
-robot-repo-ros2          35 hrs 41 mins      ████████░░░░░░░░░░░░░░░░░   33.84% 
-Comp345Project           32 hrs 18 mins      ███████░░░░░░░░░░░░░░░░░░   30.63% 
-School-LaTeX             12 hrs 0 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   11.38% 
-scsr-eskf                8 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   8.45% 
-Comp348A2                5 hrs 1 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   4.76%
+robot-repo-ros2          35 hrs 41 mins      ████████░░░░░░░░░░░░░░░░░   33.75% 
+Comp345Project           32 hrs 18 mins      ███████░░░░░░░░░░░░░░░░░░   30.54% 
+School-LaTeX             12 hrs 1 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   11.37% 
+scsr-eskf                8 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   8.43% 
+Comp348A2                5 hrs 1 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   4.75%
 
 ```
 
 
- Last Updated on 10/12/2026 20:35:22 UTC
+ Last Updated on 11/12/2026 21:43:08 UTC
 <!--END_SECTION:waka-->
 
 <div style="white-space:nowrap;width:100%;position: relative;display: inline-block">
