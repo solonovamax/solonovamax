@@ -136,24 +136,24 @@ Programming Languages:
 C++                      30 hrs 59 mins      ███████░░░░░░░░░░░░░░░░░░   29.32% 
 C/c++                    14 hrs 37 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.83% 
 Python                   13 hrs 41 mins      ███░░░░░░░░░░░░░░░░░░░░░░   12.94% 
-Latex                    11 hrs 14 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   10.63% 
+Latex                    11 hrs 13 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   10.61% 
 C/c++ header             10 hrs 1 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   9.47%
 
 Editors: 
-CLion                    88 hrs 17 mins      ████████████████████░░░░░   83.48% 
-IntelliJ                 17 hrs 28 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.52%
+CLion                    88 hrs 17 mins      ████████████████████░░░░░   83.5% 
+IntelliJ                 17 hrs 27 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.5%
 
 Projects: 
 robot-repo-ros2          35 hrs 41 mins      ████████░░░░░░░░░░░░░░░░░   33.75% 
-Comp345Project           32 hrs 18 mins      ███████░░░░░░░░░░░░░░░░░░   30.54% 
-School-LaTeX             12 hrs 1 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   11.37% 
+Comp345Project           32 hrs 18 mins      ███████░░░░░░░░░░░░░░░░░░   30.55% 
+School-LaTeX             12 hrs 0 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   11.35% 
 scsr-eskf                8 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   8.43% 
 Comp348A2                5 hrs 1 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   4.75%
 
 ```
 
 
- Last Updated on 11/12/2026 21:43:08 UTC
+ Last Updated on 12/12/2026 20:25:18 UTC
 <!--END_SECTION:waka-->
 
 <div style="white-space:nowrap;width:100%;position: relative;display: inline-block">
