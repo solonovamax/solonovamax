@@ -95,7 +95,7 @@ Here are some of the tools I use to get my work done:
 <!--START_SECTION:waka-->
 **My GitHub Data**
 
-> 295 Contributions in the Year 2026
+> 296 Contributions in the Year 2026
 > 
 > 133.3 kB Used in GitHub's Storage
 > 
@@ -133,27 +133,27 @@ Sunday       61 commits     ██████░░░░░░░░░░░�
 Time Zone: America/Toronto
 
 Programming Languages: 
-C++                      22 hrs 39 mins      ██████░░░░░░░░░░░░░░░░░░░   24.68% 
-Latex                    18 hrs 29 mins      █████░░░░░░░░░░░░░░░░░░░░   20.13% 
-C/c++                    10 hrs 46 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   11.73% 
-Python                   8 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   9.3% 
-C/c++ header             8 hrs 0 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   8.71%
+C++                      23 hrs 29 mins      ██████░░░░░░░░░░░░░░░░░░░   24.97% 
+Latex                    18 hrs 29 mins      ████░░░░░░░░░░░░░░░░░░░░░   19.65% 
+C/c++                    11 hrs 27 mins      ███░░░░░░░░░░░░░░░░░░░░░░   12.18% 
+Python                   8 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   9.08% 
+C/c++ header             8 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   8.87%
 
 Editors: 
-CLion                    66 hrs 21 mins      ██████████████████░░░░░░░   72.27% 
-IntelliJ                 25 hrs 28 mins      ██████░░░░░░░░░░░░░░░░░░░   27.73%
+CLion                    68 hrs 37 mins      ██████████████████░░░░░░░   72.94% 
+IntelliJ                 25 hrs 28 mins      ██████░░░░░░░░░░░░░░░░░░░   27.06%
 
 Projects: 
-robot-repo-ros2          36 hrs 34 mins      █████████░░░░░░░░░░░░░░░░   39.82% 
-School-LaTeX             19 hrs 54 mins      █████░░░░░░░░░░░░░░░░░░░░   21.67% 
-Comp345Project           18 hrs 45 mins      █████░░░░░░░░░░░░░░░░░░░░   20.43% 
-scsr-eskf                5 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   5.61% 
-comp348-a3               3 hrs 22 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   3.66%
+robot-repo-ros2          38 hrs 38 mins      ██████████░░░░░░░░░░░░░░░   41.07% 
+School-LaTeX             19 hrs 54 mins      █████░░░░░░░░░░░░░░░░░░░░   21.15% 
+Comp345Project           18 hrs 45 mins      ████░░░░░░░░░░░░░░░░░░░░░   19.94% 
+scsr-eskf                5 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   5.48% 
+comp348-a3               3 hrs 22 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   3.58%
 
 ```
 
 
- Last Updated on 19/12/2026 10:28:34 UTC
+ Last Updated on 20/12/2026 10:36:06 UTC
 <!--END_SECTION:waka-->
 
 <div style="white-space:nowrap;width:100%;position: relative;display: inline-block">
