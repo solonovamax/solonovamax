@@ -95,7 +95,7 @@ Here are some of the tools I use to get my work done:
 <!--START_SECTION:waka-->
 **My GitHub Data**
 
-> 296 Contributions in the Year 2026
+> 297 Contributions in the Year 2026
 > 
 > 133.3 kB Used in GitHub's Storage
 > 
@@ -135,25 +135,25 @@ Time Zone: America/Toronto
 Programming Languages: 
 C++                      23 hrs 29 mins      ██████░░░░░░░░░░░░░░░░░░░   24.97% 
 Latex                    18 hrs 29 mins      ████░░░░░░░░░░░░░░░░░░░░░   19.65% 
-C/c++                    11 hrs 27 mins      ███░░░░░░░░░░░░░░░░░░░░░░   12.18% 
-Python                   8 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   9.08% 
-C/c++ header             8 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   8.87%
+C/c++                    11 hrs 13 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   11.92% 
+Python                   8 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   9.06% 
+C/c++ header             8 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   8.7%
 
 Editors: 
-CLion                    68 hrs 37 mins      ██████████████████░░░░░░░   72.94% 
-IntelliJ                 25 hrs 28 mins      ██████░░░░░░░░░░░░░░░░░░░   27.06%
+CLion                    68 hrs 36 mins      ██████████████████░░░░░░░   72.93% 
+IntelliJ                 25 hrs 28 mins      ██████░░░░░░░░░░░░░░░░░░░   27.07%
 
 Projects: 
-robot-repo-ros2          38 hrs 38 mins      ██████████░░░░░░░░░░░░░░░   41.07% 
+robot-repo-ros2          39 hrs 9 mins       ██████████░░░░░░░░░░░░░░░   41.62% 
 School-LaTeX             19 hrs 54 mins      █████░░░░░░░░░░░░░░░░░░░░   21.15% 
 Comp345Project           18 hrs 45 mins      ████░░░░░░░░░░░░░░░░░░░░░   19.94% 
-scsr-eskf                5 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   5.48% 
+scsr-eskf                5 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   5.43% 
 comp348-a3               3 hrs 22 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   3.58%
 
 ```
 
 
- Last Updated on 20/12/2026 10:36:06 UTC
+ Last Updated on 21/12/2026 12:36:25 UTC
 <!--END_SECTION:waka-->
 
 <div style="white-space:nowrap;width:100%;position: relative;display: inline-block">
