@@ -133,27 +133,27 @@ Sunday       61 commits     ██████░░░░░░░░░░░�
 Time Zone: America/Toronto
 
 Programming Languages: 
-C++                      18 hrs 21 mins      ██████░░░░░░░░░░░░░░░░░░░   25.63% 
-Latex                    14 hrs 58 mins      █████░░░░░░░░░░░░░░░░░░░░   20.9% 
-C/c++                    9 hrs 30 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.27% 
-C/c++ header             6 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   8.75% 
-Markdown                 5 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   7.36%
+C++                      17 hrs 16 mins      ██████░░░░░░░░░░░░░░░░░░░   25.47% 
+Latex                    14 hrs 58 mins      █████░░░░░░░░░░░░░░░░░░░░   22.06% 
+C/c++                    8 hrs 43 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.85% 
+C/c++ header             5 hrs 42 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   8.4% 
+Markdown                 4 hrs 1 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   5.92%
 
 Editors: 
-CLion                    50 hrs 21 mins      █████████████████░░░░░░░░   70.33% 
-IntelliJ                 21 hrs 14 mins      ███████░░░░░░░░░░░░░░░░░░   29.67%
+CLion                    46 hrs 36 mins      █████████████████░░░░░░░░   68.69% 
+IntelliJ                 21 hrs 14 mins      ███████░░░░░░░░░░░░░░░░░░   31.31%
 
 Projects: 
-robot-repo-ros2          37 hrs 51 mins      █████████████░░░░░░░░░░░░   52.88% 
-School-LaTeX             16 hrs 4 mins       █████░░░░░░░░░░░░░░░░░░░░   22.45% 
-Comp345Project           10 hrs 9 mins       ███░░░░░░░░░░░░░░░░░░░░░░   14.18% 
-comp348-a3               3 hrs 22 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.7% 
-Comp352                  1 hrs 23 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   1.92%
+robot-repo-ros2          36 hrs 23 mins      █████████████░░░░░░░░░░░░   53.65% 
+School-LaTeX             16 hrs 4 mins       █████░░░░░░░░░░░░░░░░░░░░   23.69% 
+Comp345Project           7 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   11.58% 
+comp348-a3               3 hrs 22 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.96% 
+Comp352                  1 hrs 23 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   2.03%
 
 ```
 
 
- Last Updated on 30/12/2026 12:34:11 UTC
+ Last Updated on 31/12/2026 12:53:47 UTC
 <!--END_SECTION:waka-->
 
 <div style="white-space:nowrap;width:100%;position: relative;display: inline-block">
