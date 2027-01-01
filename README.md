@@ -95,7 +95,7 @@ Here are some of the tools I use to get my work done:
 <!--START_SECTION:waka-->
 **My GitHub Data**
 
-> 298 Contributions in the Year 2026
+> 0 Contributions in the Year 2027
 > 
 > 133.4 kB Used in GitHub's Storage
 > 
@@ -108,21 +108,21 @@ Here are some of the tools I use to get my work done:
 **When I work** 
 
 ```text
-I work mostly in the mornings: 
-Morning      17 commits     █░░░░░░░░░░░░░░░░░░░░░░░░   7.46% 
-Daytime      101 commits    ███████████░░░░░░░░░░░░░░   44.3% 
-Evening      87 commits     █████████░░░░░░░░░░░░░░░░   38.16% 
-Night        23 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.09%
+I work mostly in the evenings: 
+Morning      17 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   9.04% 
+Daytime      67 commits     ████████░░░░░░░░░░░░░░░░░   35.64% 
+Evening      84 commits     ███████████░░░░░░░░░░░░░░   44.68% 
+Night        20 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.64%
 
 
 I'm Most Productive on Sunday: 
-Monday       37 commits     ████░░░░░░░░░░░░░░░░░░░░░   16.23% 
-Tuesday      41 commits     ████░░░░░░░░░░░░░░░░░░░░░   17.98% 
-Wednesday    23 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.09% 
-Thursday     13 commits     █░░░░░░░░░░░░░░░░░░░░░░░░   5.7% 
-Friday       10 commits     █░░░░░░░░░░░░░░░░░░░░░░░░   4.39% 
-Saturday     43 commits     ████░░░░░░░░░░░░░░░░░░░░░   18.86% 
-Sunday       61 commits     ██████░░░░░░░░░░░░░░░░░░░   26.75%
+Monday       33 commits     ████░░░░░░░░░░░░░░░░░░░░░   17.55% 
+Tuesday      24 commits     ███░░░░░░░░░░░░░░░░░░░░░░   12.77% 
+Wednesday    11 commits     █░░░░░░░░░░░░░░░░░░░░░░░░   5.85% 
+Thursday     8 commits      █░░░░░░░░░░░░░░░░░░░░░░░░   4.26% 
+Friday       10 commits     █░░░░░░░░░░░░░░░░░░░░░░░░   5.32% 
+Saturday     43 commits     █████░░░░░░░░░░░░░░░░░░░░   22.87% 
+Sunday       59 commits     ███████░░░░░░░░░░░░░░░░░░   31.38%
 
 ```
 
@@ -153,7 +153,7 @@ Comp352                  1 hrs 23 mins       ░░░░░░░░░░░�
 ```
 
 
- Last Updated on 31/12/2026 12:53:47 UTC
+ Last Updated on 01/01/2027 13:25:37 UTC
 <!--END_SECTION:waka-->
 
 <div style="white-space:nowrap;width:100%;position: relative;display: inline-block">
